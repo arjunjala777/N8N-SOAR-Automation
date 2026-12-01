@@ -282,7 +282,7 @@ The full register, evidence and recommendations are in
 
 ## 9. Ownership
 
-Private project maintained by **Deva Sai Nandini Mandapalli**
-([@DevaSaiNandiniMandapalli](https://github.com/DevaSaiNandiniMandapalli)).
+Private project maintained by **Arjun Jala**.
+
 
 No open-source licence is granted by this repository. All rights reserved.
